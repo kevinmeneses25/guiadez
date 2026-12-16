@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Planejamento e gestão de vagas 2027 · Hiron</title>
+<meta name="description" content="Guia prático + planilha para gerentes de recrutamento: monte o plano de vagas 2027, aprove o orçamento com o CFO e acompanhe cada vaga com SLA.">
+<meta property="og:title" content="Planejamento e gestão de vagas 2027 · Guia + planilha grátis">
+<meta property="og:description" content="Do mapa de demanda à vaga preenchida. Com a planilha pronta para usar.">
+<meta property="og:image" content="capa-guia-vagas-2027.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1430; --ink:#0a1430; --muted:#4a5573; --blue:#326df7; --blue-soft:#8fb0ff;
+    --bg:#f7f6f3; --card:#ffffff; --line:#e4e2dc; --chip:#eef3ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+  /* header */
+  header{padding:22px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between}
+  .logo{font-weight:800;font-size:26px;letter-spacing:-.04em}
+  .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;border-radius:999px;padding:12px 22px;font-size:15px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(50,109,247,.3)}
+
+  /* hero */
+  .hero{padding:28px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .eyebrow{color:var(--blue);display:flex;align-items:center;gap:8px;margin-bottom:18px}
+  .eyebrow:before{content:"";width:7px;height:7px;background:var(--blue);transform:rotate(45deg)}
+  h1{font-size:clamp(36px,5vw,58px);line-height:1.04;letter-spacing:-.035em;font-weight:700;margin-bottom:22px}
+  h1 em{color:var(--blue);font-style:italic;font-weight:600}
+  .lead{font-size:18px;color:var(--muted);max-width:540px;margin-bottom:26px}
+  .lead b{color:var(--ink)}
+  .for{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-size:14px;margin-bottom:30px}
+  .for span{background:var(--navy);color:#fff;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700;letter-spacing:.08em}
+  .bullets{list-style:none;display:grid;gap:14px;max-width:540px}
+  .bullets li{display:flex;gap:12px;font-size:16px}
+  .bullets li:before{content:"";flex:0 0 22px;height:22px;border-radius:50%;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23326df7' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat;margin-top:2px}
+
+  /* form card */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 20px 50px rgba(10,20,48,.08);position:sticky;top:20px}
+  .card-top{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+  .card-top img{width:78px;border-radius:8px;box-shadow:0 8px 18px rgba(10,20,48,.25)}
+  .card-top h2{font-size:20px;letter-spacing:-.02em;margin-bottom:2px}
+  .card-top p{font-size:14px;color:var(--muted);margin-bottom:8px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chips i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:var(--chip);color:var(--blue);padding:4px 8px;border-radius:6px}
+  .privacy{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+
+  /* RD form overrides (keeps the embed on brand) */
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 section,
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 .bricks--section,
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 .bricks--column > div{background:transparent!important;padding:0!important;max-width:none!important}
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 *{font-family:"Plus Jakarta Sans",system-ui,sans-serif!important}
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 input,
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 select{border:1px solid var(--line)!important;border-radius:10px!important;background:#fff!important;min-height:44px}
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 button,
+  #guia-pratico-dezembro-2026-41027f6d0606b93b9c87 input[type=submit]{background:var(--blue)!important;border-radius:999px!important;font-weight:700!important;color:#fff!important}
+
+  /* sections */
+  section.block{padding:72px 0;border-top:1px solid var(--line)}
+  .sec-head{max-width:640px;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:12px 0 10px}
+  .sec-head p{color:var(--muted);font-size:17px}
+  .label{color:var(--blue)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .stat b{display:block;font-size:40px;letter-spacing:-.04em;color:var(--blue);line-height:1;margin-bottom:10px}
+  .stat p{font-size:14px;color:var(--ink)}
+  .stat small{display:block;font-size:11px;color:var(--muted);margin-top:10px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step .n{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--blue);display:flex;justify-content:space-between;margin-bottom:14px}
+  .step .n span{color:var(--muted)}
+  .step h3{font-size:19px;letter-spacing:-.02em;margin-bottom:6px}
+  .step p{font-size:14.5px;color:var(--muted)}
+
+  .dark{background:var(--navy);color:#fff;border-top:none}
+  .dark .sec-head p{color:#b8c2dc}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .tab{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;background:rgba(255,255,255,.03)}
+  .tab .mono{color:var(--blue-soft);font-size:11px}
+  .tab h3{font-size:18px;margin:8px 0 4px}
+  .tab p{font-size:14px;color:#b8c2dc}
+  .rule{margin-top:28px;border-left:3px solid var(--blue);padding:4px 0 4px 18px;color:#dfe6f7;font-size:16px;max-width:760px}
+
+  .final{text-align:center}
+  .final h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.03em;line-height:1.1;margin:12px auto 14px;max-width:720px}
+  .final p{color:var(--muted);max-width:560px;margin:0 auto 26px;font-size:17px}
+
+  footer{padding:30px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:36px}
+    .card{position:static}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .steps,.tabs{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .steps,.tabs{grid-template-columns:1fr}
+    header .btn{display:none}
+    section.block{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="https://wehiron.com">hiron</a>
+    <a class="btn" href="#baixar">Baixar o guia</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO + FORM -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow mono">Guia prático + planilha · grátis</div>
+        <h1>Planejamento e gestão de <em>vagas 2027.</em></h1>
+        <p class="lead">Chegue em janeiro com as vagas do ano <b>priorizadas, orçadas e aprovadas pelo CFO</b>, e prove mês a mês que o plano está andando. Em uma tarde, o rascunho do seu plano fica pronto.</p>
+        <div class="for"><span>PARA</span> Gerentes de Recrutamento, Heads de TA e HRBPs</div>
+        <ul class="bullets">
+          <li>Roteiro de 6 perguntas para mapear as vagas com cada gestor, ligadas a uma meta de negócio</li>
+          <li>Matriz A/B/C com SLA de shortlist e de contratação para cada prioridade</li>
+          <li>Como orçar pelo custo real de 2027 e levar ao CFO uma decisão, não uma lista</li>
+          <li>Planilha pronta: plano de vagas, kickoff, acompanhamento com SLA e painel para a reunião mensal</li>
+        </ul>
+      </div>
+
+      <aside class="card" id="baixar">
+        <div class="card-top">
+          <img src="capa-guia-vagas-2027.jpg" alt="Capa do guia Planejamento e gestão de vagas 2027">
+          <div>
+            <h2>Baixe o guia grátis</h2>
+            <p>Receba o PDF e a planilha no seu e-mail.</p>
+            <div class="chips"><i>PDF</i><i>15 págs</i><i>Planilha</i></div>
+          </div>
+        </div>
+
+        <div role="main" id="guia-pratico-dezembro-2026-41027f6d0606b93b9c87"></div>
+        <script type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js"></script>
+        <script type="text/javascript"> new RDStationForms('guia-pratico-dezembro-2026-41027f6d0606b93b9c87', 'null').createForm();</script>
+
+        <p class="privacy">Seus dados ficam com a Hiron e você pode se descadastrar quando quiser.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CONTEXTO -->
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label mono">◆ Por que agora</div>
+        <h2>2027 vai ser disputado. Quem planeja antes, contrata antes.</h2>
+        <p>As mesmas empresas vão buscar os mesmos perfis ao mesmo tempo. Vaga aberta em abril compete com quem abriu em janeiro.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>53%</b><p>de intenção líquida de contratação no Brasil, a 2ª maior do mundo</p><small>ManpowerGroup, 4º tri 2026</small></div>
+        <div class="stat"><b>83%</b><p>dos empregadores de TI no Brasil relatam dificuldade para contratar</p><small>ManpowerGroup, Escassez de Talentos 2026</small></div>
+        <div class="stat"><b>50%</b><p>das empresas já pagam acima do orçamento previsto para atrair talentos</p><small>Robert Half, Guia Salarial 2027</small></div>
+        <div class="stat"><b>45du</b><p>é a média de mercado para fechar uma vaga sênior de tecnologia</p><small>Robert Half, 2025</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O CICLO -->
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label mono">◆ O que tem no guia</div>
+        <h2>Seis etapas, uma planilha.</h2>
+        <p>As quatro primeiras montam o plano. As duas últimas fazem ele acontecer.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">01 <span>DEZ</span></div><h3>Mapear</h3><p>Levante todas as vagas do ano com cada gestor, começando pela meta, não pelo cargo.</p></div>
+        <div class="step"><div class="n">02 <span>DEZ</span></div><h3>Priorizar A/B/C</h3><p>Cruze impacto na meta e escassez do perfil para definir prioridade, SLA e ordem de abertura.</p></div>
+        <div class="step"><div class="n">03 <span>DEZ · JAN</span></div><h3>Orçar</h3><p>Custo no ano, custo cheio e custo da cadeira vazia, com faixas de 2027 e fator CLT.</p></div>
+        <div class="step"><div class="n">04 <span>JAN</span></div><h3>Aprovar</h3><p>Leve ao CFO cenários, distribuição por trimestre e gatilhos de liberação.</p></div>
+        <div class="step"><div class="n">05 <span>O ANO TODO</span></div><h3>Executar com SLA</h3><p>Kickoff antes de abrir, shortlist no prazo e feedback em até 48h.</p></div>
+        <div class="step"><div class="n">06 <span>MENSAL</span></div><h3>Medir e revisar</h3><p>Painel na reunião mensal e replanejamento a cada trimestre.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANILHA -->
+  <section class="block dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="mono" style="color:var(--blue-soft)">◆ Bônus: a planilha</div>
+        <h2>Do plano à vaga preenchida, em seis abas.</h2>
+        <p>Você preenche as células amarelas. Custos, prazos, status de SLA e painel se calculam sozinhos.</p>
+      </div>
+      <div class="tabs">
+        <div class="tab"><div class="mono">Aba 1</div><h3>Premissas</h3><p>Orçamento, fator CLT, fee de parceiro, SLAs e feriados.</p></div>
+        <div class="tab"><div class="mono">Aba 2</div><h3>Plano de vagas</h3><p>Uma linha por vaga, com data limite de abertura e custo no ano.</p></div>
+        <div class="tab"><div class="mono">Aba 3</div><h3>Aprovação</h3><p>Decisão do CFO vaga a vaga: aprovada, em análise ou condicionada.</p></div>
+        <div class="tab"><div class="mono">Aba 4</div><h3>Kickoff da vaga</h3><p>Briefing em 7 blocos e scorecard com pesos, antes de abrir.</p></div>
+        <div class="tab"><div class="mono">Aba 5</div><h3>Acompanhamento</h3><p>Datas, funil e situação do SLA de cada vaga aberta.</p></div>
+        <div class="tab"><div class="mono">Aba 6</div><h3>Painel</h3><p>Orçamento, plano realizado e SLA prontos para o slide.</p></div>
+      </div>
+      <p class="rule">Regra de ouro: toda vaga do plano responde a três perguntas. Qual meta ela destrava, quanto custa no ano e até quando precisa estar aberta.</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="block final">
+    <div class="wrap">
+      <div class="label mono">◆ Pronto para janeiro?</div>
+      <h2>Leve um plano defensável para a reunião com o CFO.</h2>
+      <p>Guia de 15 páginas + planilha pronta, grátis. Você recebe os dois no e-mail assim que se cadastrar.</p>
+      <a class="btn" href="#baixar">Quero o guia e a planilha</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Hiron Talent Advisory · Av. das Nações Unidas, 12.901, 25º andar, São Paulo</span>
+    <a href="https://wehiron.com">wehiron.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
